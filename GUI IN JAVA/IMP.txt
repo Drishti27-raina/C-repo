@@ -1,0 +1,21 @@
+jar tf ~/Desktop/"GUI IN JAVA"/lib/mysql-connector-j-26.10.0.jar | grep Driver.class.   use in terminal to get  com/mysql/cj/jdbc/Driver.class
+
+
+after jdbc 4.0 if jar file  is connected best then no need to load driver class (optional)
+
+
+"jdbc:mysql://localhost:3306/BANK_MANAGEMENT_SYSTEM" 
+in this jdbc:mysql:// tells drivermanager of java that using jdbc protocol u have to connect to mysql database
+
+localhost=127.0.0.1 is lookback ip address which tells on which computer it is present //lookback means device ip even eif no internet connectivity
+3306=port number (to check mysql mai likho -- >  show variables like 'port')
+BANK_MANAGEMENT_SYSTEM =database which we want to connect
+
+
+
+
+Java JDBC mein Statement ek interface hai (java.sql.Statement) jo aapke Java program aur MySQL database ke beech SQL queries le jaane aur unhe execute (chalane) ka kaam karta hai.
+we used connection interface build in method c.creteStatemnt 
+it created channel object 
+and stored it in statemnt variable
+so no need to write conn.c.creteStatemnt.excuteUpdate() diectly use conn.s.executeUpdate()
